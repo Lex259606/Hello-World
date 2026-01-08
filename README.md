@@ -9,3 +9,9 @@
 # Welcome to ENTR-451
 
 This is an example of a GitHub repository.
+Tonight is going great!!!!!
+
+Commig Steps: 
+1. Stage the change 
+2. Add a message and commmit the change
+3. Push the commit to Github
